@@ -1,0 +1,10 @@
+,statistic,p
+Breusch-Pagan,56.8168,0.0
+White,204.7999,0.0
+Breusch-Godfrey (5 lags),12.0774,0.0337
+Ljung-Box residuals (10 lags),19.5889,0.0334
+ARCH-LM (5 lags),102.8005,0.0
+Jarque-Bera,4796.2063,0.0
+Durbin-Watson,2.0468,
+Excess kurtosis,9.2292,
+Max VIF,1.9526,
