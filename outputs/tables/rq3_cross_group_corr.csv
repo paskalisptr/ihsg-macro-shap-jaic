@@ -1,0 +1,11 @@
+pair,abs_corr
+bi_rate_lag1 ~ fed_funds_rate_lag1,0.627
+bi_rate_lag1 ~ vix_lag1,0.161
+indonia_lag1 ~ sp500_lag1,0.134
+usdidr_lag1 ~ dxy_lag1,0.061
+indonia_lag1 ~ fed_funds_rate_lag1,0.056
+bi_rate_lag1 ~ dxy_lag1,0.044
+bi_rate_lag1 ~ oil_wti_lag1,0.039
+indonia_lag1 ~ oil_wti_lag1,0.036
+usdidr_lag1 ~ vix_lag1,0.034
+usdidr_lag1 ~ epu_lag1,0.031

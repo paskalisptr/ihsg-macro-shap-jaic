@@ -1,0 +1,4 @@
+model,base_rmse,domestic_rmse_increase,global_rmse_increase,domestic_share_of_increase
+rf,0.015249,5e-06,0.000287,0.016104
+xgb,0.015272,-2.2e-05,0.000319,-0.072505
+lr,0.015116,0.0001,0.000415,0.193323

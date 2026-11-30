@@ -1,0 +1,4 @@
+model,path_dependent,interventional
+rf,0.0654,0.0652
+xgb,0.2042,0.2022
+lr,,0.2876
